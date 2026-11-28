@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Runtime database (recreated from the seed on first request)
+data/db.json
+data/*.tmp
+
+# Local editor / assistant settings
+.claude/
+
+.env*.local
+.DS_Store
+npm-debug.log*
